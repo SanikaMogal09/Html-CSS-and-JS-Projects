@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: rgb(94, 90, 90);
+}
+
+.card{
+    width: 80%;
+    background: wheat;
+    padding: 20px;
+    margin: 20px;
+    font-family: sans-serif;
+    line-height: 28px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    background-color: transparent;
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background: burlywood;
+    border-radius: 100px;
+    background-color: #FEE140;
+    background-image: linear-gradient(90deg, #fadaa8 0%, #b6a55c 100%);
+
+}
+
+
